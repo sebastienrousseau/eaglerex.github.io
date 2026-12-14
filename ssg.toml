@@ -1,0 +1,27 @@
+# Site configuration for eaglerex.com, built with `make build`.
+# The paths are relative to the repository root. The layouts come from
+# themes/eaglerex in ssg-themes.github.io (`make theme-sync`).
+
+site_name = "Eagle Rex Cycling Club"
+site_title = "Eagle Rex Cycling Club: Dare to Soar"
+site_description = "The Eagle Rex Cycling Club provides effective fitness training methods and workout programs to cyclists of all skill and experience levels."
+base_url = "https://eaglerex.com"
+language = "en-GB"
+
+content_dir = "content"
+template_dir = "_layouts"
+output_dir = "site"
+
+# Agentic discovery: /agents.txt, /.well-known/ai-plugin.json and
+# /.well-known/mcp.json.
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+# Security headers in `_headers`, which Cloudflare Workers static assets
+# read.
+[edge_headers]
+targets = ["cloudflare"]
